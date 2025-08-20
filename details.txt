@@ -1,0 +1,48 @@
+numpy=Mathematical operations
+pandas=
+seaborn=
+matplotlib=
+
+df.head()= Method to show first few rows(by default it shows 5 rows)
+df.head(10)=Shows first 10 rows
+
+df.tail()= Method to show last few rows(by default it shows 5 rows)
+df.tail(10)= Shows last 10 rows
+
+df.info()= Provides a concise summary of the DataFrame.It shows the number of rows, columns, and column data types.It also highlights non-null counts to check for missing values.
+
+df.duplicated()= Checks for duplicate rows in the DataFrame.
+It returns True for duplicates and False for unique rows.
+
+df.duplicated().sum()= Counts the total number of duplicate rows.It returns an integer showing how many duplicates exist.Useful for quickly checking dataset cleanliness.
+
+df.describe()= Generates descriptive statistics of numeric columns.It shows count, mean, min, max, standard deviation, and quartiles.Helps understand the distribution and summary of data quickly
+
+
+df.drop()= Is used to remove rows or columns.
+
+axis=1 = Means we are dropping columns (if it was axis=0, it would drop rows).
+
+inplace=True = Makes the change directly in the original DataFrame instead of creating a new one.
+
+
+unique()= In pandas is a method that shows all the distinct values in a column (or Series).
+
+nunique()= In pandas is used to count the number of unique values in a Series or DataFrame column.
+
+
+value_counts()= Counts how many times each unique value appears in column, then returns the results in descending order by default, and it is useful for seeing the frequency distribution of values.
+
+
+dropna()= It is a pandas function used to remove rows (or columns) that contain missing values (NaN).
+
+isna()= It is a pandas function that checks for missing values (NaN).
+
+
+isna().sum()= Counts how many missing (NaN) values are in each column.
+
+
+astype()= In pandas is used to convert a Series or DataFrame column to a different data type.
+
+
+
